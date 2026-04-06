@@ -22,7 +22,7 @@
 
 ```bash
 # Клонировать репозиторий
-git clone https://github.com/<ваш-username>/task-tracker.git
+git clone https://github.com/Slofya/task-tracker.git
 cd task-tracker
 
 # Создать виртуальное окружение
